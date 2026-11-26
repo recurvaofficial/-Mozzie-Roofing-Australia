@@ -2,13 +2,13 @@
 
 @layer base {
   body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: #0B1F3A;
-    color: #0B1F3A;
+    font-family: var(--font-body);
+    background-color: var(--color-dark);
+    color: var(--color-dark);
   }
 
   h1, h2, .font-display {
-    font-family: 'Anton', Impact, sans-serif;
+    font-family: var(--font-display);
     letter-spacing: 0.01em;
   }
 }
